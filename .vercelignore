@@ -1,0 +1,5 @@
+# Exclude raw unoptimized source materials from Vercel uploads
+MATERIAIS/
+.git/
+node_modules/
+.next/
