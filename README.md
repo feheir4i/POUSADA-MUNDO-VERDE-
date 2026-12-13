@@ -32,3 +32,9 @@ npm run start
 - `app/robots.ts` & `app/sitemap.ts` — Regras de indexação e sitemap dinâmico.
 - `public/llms.txt` — Resumo estruturado para buscadores e assistentes de IA.
 - `next.config.ts` — Headers de segurança HTTP (CSP, HSTS, X-Frame-Options, nosniff, Permissions-Policy, COOP) e otimização de imagens.
+
+## Licença
+
+O código-fonte deste projeto está licenciado sob a licença MIT. Consulte o arquivo LICENSE para mais detalhes.
+
+O nome Pousada Mundo Verde, o logotipo, as fotos, os vídeos, os textos, as avaliações, os dados de contato e os demais materiais da marca não fazem parte dessa licença. Todos os direitos sobre esses materiais ficam reservados aos seus respectivos donos, e o uso deles exige autorização prévia.
